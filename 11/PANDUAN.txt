@@ -1,0 +1,37 @@
+PANDUAN MODUL 11 (WINDOWS)
+
+A. Persiapan
+1. Instal Python dari python.org/downloads (centang "Add python.exe to PATH" jika ada).
+2. Ekstrak ZIP ke C:\Users\ASUS\OneDrive\Desktop\prak-dis-dec\11
+3. Buka PowerShell, lalu jalankan:
+   cd "C:\Users\ASUS\OneDrive\Desktop\prak-dis-dec\11"
+   python --version
+   (jika gagal, ganti "python" dengan "py")
+
+B. Tugas 1
+   python tugas1_hash.py
+   Bandingkan dengan modul dan tulis simpulan Anda.
+
+C. Tugas 2
+   python blockchain_demo_01.py
+   Jelaskan CoreBlockchain.py, UtdiBlockchain.py, dan blockchain_demo_01.py.
+   Hash akan berbeda dari modul karena memakai waktu pembuatan blok.
+
+D. MetaMask
+1. Buka metamask.io, klik Get MetaMask, pasang ekstensi sesuai browser.
+2. Klik Extensions > MetaMask > Continue.
+3. Create a new wallet > Use Secret Recovery Phrase > buat password.
+4. Simpan Recovery Phrase di tempat aman, di luar folder OneDrive ini.
+   Jangan dibagikan atau di-screenshot.
+
+E. Sepolia dan token testnet
+1. MetaMask > Networks > aktifkan Show test networks > Sepolia.
+2. Buka faucets.chain.link, pilih Ethereum Sepolia yang berisi ETH (bukan LINK), Continue.
+3. Connect > MetaMask > Connect.
+4. Get tokens > periksa asal permintaan faucets.chain.link > Confirm.
+5. Tunggu Success, cek saldo SepoliaETH.
+   Jika ditolak, coba faucet lain (mis. Google Cloud Web3).
+
+F. Tugas 3
+1. Jelaskan DApps, NFT, DEX, Tokenization, Stablecoins.
+2. Pilih peranti pengembangan DApps di Ethereum dan jelaskan alasannya.
